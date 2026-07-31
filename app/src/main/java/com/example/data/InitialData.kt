@@ -548,6 +548,563 @@ object InitialData {
             option4 = "දුකින් මිදී නිර්වාණය සාක්ෂාත් කිරීම",
             option5 = "ප්‍රසිද්ධිය ලබා ගැනීම",
             correctIndex = 3
-        )
+        ),
+        // SET 6 (06 කොටස)
+
+McqQuestion(
+    setNumber = 6,
+    questionText = "සොළොස් මහා ජනපද අයත් වූයේ කුමන කාලයටද?",
+    option1 = "ක්‍රිස්තු පූර්ව 6 වන සියවස",
+    option2 = "ක්‍රිස්තු වර්ෂ 6 වන සියවස",
+    option3 = "ක්‍රිස්තු පූර්ව 2 වන සියවස",
+    option4 = "ක්‍රිස්තු වර්ෂ 10 වන සියවස",
+    option5 = "ක්‍රිස්තු පූර්ව 1 වන සියවස",
+    correctIndex = 0
+),
+
+McqQuestion(
+    setNumber = 6,
+    questionText = "සොළොස් මහා ජනපද පිළිබඳ සඳහන් වන බෞද්ධ මූලාශ්‍රය කුමක්ද?",
+    option1 = "දීඝ නිකාය",
+    option2 = "අංගුත්තර නිකාය",
+    option3 = "මජ්ඣිම නිකාය",
+    option4 = "සංයුත්ත නිකාය",
+    option5 = "ඛුද්දක නිකාය",
+    correctIndex = 1
+),
+
+McqQuestion(
+    setNumber = 6,
+    questionText = "සොළොස් මහා ජනපද යුගය හඳුන්වන්නේ කුමන නාමයෙන්ද?",
+    option1 = "පළමු නාගරීකරණය",
+    option2 = "යකඩ යුගය",
+    option3 = "දෙවන නාගරීකරණය",
+    option4 = "ගල් යුගය",
+    option5 = "වාරිමාර්ග යුගය",
+    correctIndex = 2
+),
+
+McqQuestion(
+    setNumber = 6,
+    questionText = "මෙම යුගයේ දියුණුවට ප්‍රධාන හේතුවක් වූයේ",
+    option1 = "මුහුදු වෙළඳාම",
+    option2 = "රෙදි කර්මාන්තය",
+    option3 = "අශ්ව පාලනය",
+    option4 = "යකඩ භාවිතය",
+    option5 = "ධීවර කර්මාන්තය",
+    correctIndex = 3
+),
+
+McqQuestion(
+    setNumber = 6,
+    questionText = "සොළොස් මහා ජනපද ප්‍රධාන පාලන ක්‍රම ගණන කීයද?",
+    option1 = "එකක්",
+    option2 = "දෙකක්",
+    option3 = "තුනක්",
+    option4 = "හතරක්",
+    option5 = "පහක්",
+    correctIndex = 1
+),
+
+McqQuestion(
+    setNumber = 6,
+    questionText = "රාජාණ්ඩු පාලන ක්‍රමය යනු",
+    option1 = "රජෙකු විසින් පාලනය කිරීම",
+    option2 = "ජනතාව විසින් ඡන්දයෙන් පාලනය කිරීම",
+    option3 = "භික්ෂූන් විසින් පාලනය කිරීම",
+    option4 = "වෙළෙන්දන් විසින් පාලනය කිරීම",
+    option5 = "ගම්වාසීන් විසින් පාලනය කිරීම",
+    correctIndex = 0
+),
+
+McqQuestion(
+    setNumber = 6,
+    questionText = "ගණතන්ත්‍ර පාලන ක්‍රමයේ තීරණ ගනු ලැබුවේ",
+    option1 = "එක් රජෙකු",
+    option2 = "විදේශීය පාලකයෙකු",
+    option3 = "ප්‍රභූවරුන් හා ගෝත්‍රික නායකයින්",
+    option4 = "භික්ෂූන් පමණක්",
+    option5 = "වෙළෙන්දන් පමණක්",
+    correctIndex = 2
+),
+
+McqQuestion(
+    setNumber = 6,
+    questionText = "රාජාණ්ඩුවකට උදාහරණයක් වන්නේ",
+    option1 = "වජ්ජි",
+    option2 = "මල්ල",
+    option3 = "කාම්බෝජ",
+    option4 = "මගධ",
+    option5 = "චේති",
+    correctIndex = 3
+),
+
+McqQuestion(
+    setNumber = 6,
+    questionText = "සමූහාණ්ඩුවකට උදාහරණයක් වන්නේ",
+    option1 = "මගධ",
+    option2 = "කෝසල",
+    option3 = "අංග",
+    option4 = "කාසි",
+    option5 = "වජ්ජි",
+    correctIndex = 4
+),
+
+McqQuestion(
+    setNumber = 6,
+    questionText = "සොළොස් මහා ජනපද පිළිබඳ සඳහන් වන්නේ",
+    option1 = "පැරණි භාරතය",
+    option2 = "චීනය",
+    option3 = "ශ්‍රී ලංකාව",
+    option4 = "ග්‍රීසිය",
+    option5 = "රෝමය",
+    correctIndex = 0
+),
+// SET 7 (07 කොටස)
+
+McqQuestion(
+    setNumber = 7,
+    questionText = "කාසි ජනපදයේ අගනුවර වූයේ",
+    option1 = "බරණැස",
+    option2 = "රජගහ නුවර",
+    option3 = "සැවැත් නුවර",
+    option4 = "චම්පා",
+    option5 = "විශාලා",
+    correctIndex = 0
+),
+
+McqQuestion(
+    setNumber = 7,
+    questionText = "කාසි ජනපදය ප්‍රසිද්ධ වූයේ",
+    option1 = "අශ්වයන් ඇති කිරීම",
+    option2 = "රෙදිපිළි කර්මාන්තය",
+    option3 = "ගව පාලනය",
+    option4 = "යකඩ කර්මාන්තය",
+    option5 = "නාවික හමුදාව",
+    correctIndex = 1
+),
+
+McqQuestion(
+    setNumber = 7,
+    questionText = "කාසි ජනපදය පසුව යටත් වූයේ",
+    option1 = "මගධයට",
+    option2 = "කෝසලයට",
+    option3 = "වජ්ජියට",
+    option4 = "අවන්තියට",
+    option5 = "ගන්ධාරයට",
+    correctIndex = 1
+),
+
+McqQuestion(
+    setNumber = 7,
+    questionText = "කෝසල ජනපදයේ ප්‍රධාන අගනුවරක් වූයේ",
+    option1 = "චම්පා",
+    option2 = "විශාලා",
+    option3 = "සැවැත් නුවර",
+    option4 = "තක්ෂිලා",
+    option5 = "කුසිනාරා",
+    correctIndex = 2
+),
+
+McqQuestion(
+    setNumber = 7,
+    questionText = "කෝසල ජනපදයේ බුද්ධ කාලීන රජු වූයේ",
+    option1 = "බිම්බිසාර",
+    option2 = "අජාසත්ත",
+    option3 = "උදේන",
+    option4 = "පසේනදී රජතුමා",
+    option5 = "චණ්ඩපජ්ජෝත",
+    correctIndex = 3
+),
+
+McqQuestion(
+    setNumber = 7,
+    questionText = "බුදුන් වහන්සේ වැඩිම වස් කාලයක් ගත කළේ",
+    option1 = "ජේතවනාරාමයේ",
+    option2 = "වේළුවනාරාමයේ",
+    option3 = "මිගදායේ",
+    option4 = "ඉසිපතනයේ",
+    option5 = "මහාවිහාරයේ",
+    correctIndex = 0
+),
+
+McqQuestion(
+    setNumber = 7,
+    questionText = "අංග ජනපදයේ අගනුවර වූයේ",
+    option1 = "රජගහ",
+    option2 = "චම්පා",
+    option3 = "කොසඹෑ",
+    option4 = "මථුරා",
+    option5 = "විරාටනගර්",
+    correctIndex = 1
+),
+
+McqQuestion(
+    setNumber = 7,
+    questionText = "අංග ජනපදය දියුණු වූයේ",
+    option1 = "ගව පාලනයෙන්",
+    option2 = "වනාන්තර කර්මාන්තයෙන්",
+    option3 = "නාවික වෙළඳාමෙන්",
+    option4 = "රෙදි නිෂ්පාදනයෙන්",
+    option5 = "මැණික් කර්මාන්තයෙන්",
+    correctIndex = 2
+),
+
+McqQuestion(
+    setNumber = 7,
+    questionText = "අංග ජනපදය යටත් කරගත්තේ",
+    option1 = "පසේනදී රජු",
+    option2 = "උදේන රජු",
+    option3 = "චණ්ඩපජ්ජෝත රජු",
+    option4 = "බිම්බිසාර රජු",
+    option5 = "පුක්කුසාති රජු",
+    correctIndex = 3
+),
+
+McqQuestion(
+    setNumber = 7,
+    questionText = "අංග ජනපදය පිහිටා තිබූ වැදගත් වෙළඳ මධ්‍යස්ථානය වූයේ",
+    option1 = "යමුනා නදිය",
+    option2 = "ගෝදාවරී නදිය",
+    option3 = "ගංගා නදිය",
+    option4 = "සිංධු නදිය",
+    option5 = "කාවේරි නදිය",
+    correctIndex = 2
+),
+// SET 8 (08 කොටස)
+
+McqQuestion(
+    setNumber = 8,
+    questionText = "මගධ ජනපදයේ මුල් අගනුවර වූයේ",
+    option1 = "රජගහ නුවර",
+    option2 = "පාටලීපුත්‍ර",
+    option3 = "චම්පා",
+    option4 = "විශාලා",
+    option5 = "සැවැත් නුවර",
+    correctIndex = 0
+),
+
+McqQuestion(
+    setNumber = 8,
+    questionText = "මගධ ජනපදයේ පසුව අගනුවර බවට පත්වූයේ",
+    option1 = "රජගහ නුවර",
+    option2 = "පාටලීපුත්‍ර",
+    option3 = "බරණැස",
+    option4 = "තක්ෂිලා",
+    option5 = "කුසිනාරා",
+    correctIndex = 1
+),
+
+McqQuestion(
+    setNumber = 8,
+    questionText = "සොළොස් මහා ජනපද අතරින් වඩාත්ම බලවත් රාජ්‍යය වූයේ",
+    option1 = "කෝසල",
+    option2 = "කාසි",
+    option3 = "මගධ",
+    option4 = "වජ්ජි",
+    option5 = "අංග",
+    correctIndex = 2
+),
+
+McqQuestion(
+    setNumber = 8,
+    questionText = "මගධයේ ප්‍රසිද්ධ රජවරුන් දෙදෙනා වූයේ",
+    option1 = "පසේනදී හා උදේන",
+    option2 = "චණ්ඩපජ්ජෝත හා පුක්කුසාති",
+    option3 = "අශෝක හා දේවානම්පියතිස්ස",
+    option4 = "බිම්බිසාර හා අජාසත්ත",
+    option5 = "සිසුපාල හා උදේන",
+    correctIndex = 3
+),
+
+McqQuestion(
+    setNumber = 8,
+    questionText = "මගධ ජනපදයේ දියුණුවට ප්‍රධාන හේතුවක් වූයේ",
+    option1 = "සාරවත් පස හා යකඩ සම්පත්",
+    option2 = "මුහුදු වෙළඳාම",
+    option3 = "ගව පාලනය",
+    option4 = "රෙදි කර්මාන්තය",
+    option5 = "අශ්ව පාලනය",
+    correctIndex = 0
+),
+
+McqQuestion(
+    setNumber = 8,
+    questionText = "වජ්ජි ජනපදයේ අගනුවර වූයේ",
+    option1 = "විශාලා",
+    option2 = "රජගහ",
+    option3 = "චම්පා",
+    option4 = "මථුරා",
+    option5 = "තක්ෂිලා",
+    correctIndex = 0
+),
+
+McqQuestion(
+    setNumber = 8,
+    questionText = "වජ්ජි සමූහාණ්ඩුව සැදී තිබුණේ",
+    option1 = "ගෝත්‍ර 5කින්",
+    option2 = "ගෝත්‍ර 8කින්",
+    option3 = "ගෝත්‍ර 10කින්",
+    option4 = "ගෝත්‍ර 12කින්",
+    option5 = "ගෝත්‍ර 16කින්",
+    correctIndex = 1
+),
+
+McqQuestion(
+    setNumber = 8,
+    questionText = "වජ්ජි ජනපදයේ ප්‍රධාන ගෝත්‍රයක් වූයේ",
+    option1 = "කුරු",
+    option2 = "මච්ඡ",
+    option3 = "ලිච්ඡවි",
+    option4 = "අස්සක",
+    option5 = "අවන්ති",
+    correctIndex = 2
+),
+
+McqQuestion(
+    setNumber = 8,
+    questionText = "වජ්ජි ජනපදය පාලනය කළේ",
+    option1 = "එක් රජෙකු",
+    option2 = "විදේශීය පාලකයෙකු",
+    option3 = "භික්ෂූන් වහන්සේලා",
+    option4 = "සමූහාණ්ඩු ක්‍රමයට",
+    option5 = "වෙළෙන්දන් පිරිසක්",
+    correctIndex = 3
+),
+
+McqQuestion(
+    setNumber = 8,
+    questionText = "වජ්ජි ජනතාව අනුගමනය කළේ",
+    option1 = "අපරිහානීය ධර්ම",
+    option2 = "අටසිල්",
+    option3 = "දසරාජ ධර්ම",
+    option4 = "පන්සිල්",
+    option5 = "අෂ්ටාංගික මාර්ගය",
+    correctIndex = 0
+),
+// SET 9 (09 කොටස)
+
+McqQuestion(
+    setNumber = 9,
+    questionText = "මල්ල ජනපදයේ ප්‍රධාන අගනුවරක් වූයේ",
+    option1 = "කුසිනාරා",
+    option2 = "විශාලා",
+    option3 = "රජගහ",
+    option4 = "මථුරා",
+    option5 = "තක්ෂිලා",
+    correctIndex = 0
+),
+
+McqQuestion(
+    setNumber = 9,
+    questionText = "බුදුන් වහන්සේ මහා පරිනිර්වාණයට පත් වූයේ",
+    option1 = "ජේතවනාරාමයේ",
+    option2 = "උපවත්තන සල් උයනේ",
+    option3 = "මිගදායේ",
+    option4 = "වේළුවනාරාමයේ",
+    option5 = "ඉසිපතනයේ",
+    correctIndex = 1
+),
+
+McqQuestion(
+    setNumber = 9,
+    questionText = "චේති ජනපදයේ අගනුවර වූයේ",
+    option1 = "කොසඹෑ",
+    option2 = "කුසිනාරා",
+    option3 = "සුක්තිමතී",
+    option4 = "චම්පා",
+    option5 = "මථුරා",
+    correctIndex = 2
+),
+
+McqQuestion(
+    setNumber = 9,
+    questionText = "චේති ජනපදය පිහිටා තිබුණේ",
+    option1 = "ගංගා නදිය අසල",
+    option2 = "ගෝදාවරී නදිය අසල",
+    option3 = "සිංධු නදිය අසල",
+    option4 = "යමුනා නදිය අසල",
+    option5 = "කාවේරි නදිය අසල",
+    correctIndex = 3
+),
+
+McqQuestion(
+    setNumber = 9,
+    questionText = "චේති ජනපදයේ ප්‍රසිද්ධ රජු ලෙස සැලකෙන්නේ",
+    option1 = "සිසුපාල රජු",
+    option2 = "බිම්බිසාර රජු",
+    option3 = "අජාසත්ත රජු",
+    option4 = "පසේනදී රජු",
+    option5 = "උදේන රජු",
+    correctIndex = 0
+),
+
+McqQuestion(
+    setNumber = 9,
+    questionText = "වත්ස ජනපදයේ අගනුවර වූයේ",
+    option1 = "කොසඹෑ නුවර",
+    option2 = "විශාලා",
+    option3 = "රජගහ",
+    option4 = "තක්ෂිලා",
+    option5 = "බරණැස",
+    correctIndex = 0
+),
+
+McqQuestion(
+    setNumber = 9,
+    questionText = "වත්ස ජනපදයේ බුද්ධ කාලීන පාලකයා වූයේ",
+    option1 = "චණ්ඩපජ්ජෝත රජු",
+    option2 = "උදේන රජු",
+    option3 = "බිම්බිසාර රජු",
+    option4 = "පුක්කුසාති රජු",
+    option5 = "පසේනදී රජු",
+    correctIndex = 1
+),
+
+McqQuestion(
+    setNumber = 9,
+    questionText = "වත්ස ජනපදය පිහිටා තිබුණේ",
+    option1 = "ගංගා නදී තීරයේ",
+    option2 = "සිංධු නදී තීරයේ",
+    option3 = "යමුනා නදී තීරයේ",
+    option4 = "ගෝදාවරී නදී තීරයේ",
+    option5 = "කාවේරි නදී තීරයේ",
+    correctIndex = 2
+),
+
+McqQuestion(
+    setNumber = 9,
+    questionText = "කුරු ජනපදයේ ප්‍රධාන අගනුවරක් වූයේ",
+    option1 = "විශාලා",
+    option2 = "කුසිනාරා",
+    option3 = "කොසඹෑ",
+    option4 = "ඉන්ද්‍රප්‍රස්ථ",
+    option5 = "මථුරා",
+    correctIndex = 3
+),
+
+McqQuestion(
+    setNumber = 9,
+    questionText = "මහා සතිපට්ඨාන සූත්‍රය දේශනා කළේ",
+    option1 = "කුරු ජනපදයේ",
+    option2 = "කෝසල ජනපදයේ",
+    option3 = "මගධ ජනපදයේ",
+    option4 = "අංග ජනපදයේ",
+    option5 = "අවන්ති ජනපදයේ",
+    correctIndex = 0
+),
+// SET 10 (10 කොටස)
+
+McqQuestion(
+    setNumber = 10,
+    questionText = "පංචාල ජනපදයේ උතුරු අගනුවර වූයේ",
+    option1 = "කම්පිල්‍ය",
+    option2 = "අහිච්ඡත්‍ර",
+    option3 = "මථුරා",
+    option4 = "විරාටනගර්",
+    option5 = "තක්ෂිලා",
+    correctIndex = 1
+),
+
+McqQuestion(
+    setNumber = 10,
+    questionText = "මච්ඡ ජනපදයේ අගනුවර වූයේ",
+    option1 = "විරාටනගර්",
+    option2 = "රජගහ",
+    option3 = "විශාලා",
+    option4 = "කුසිනාරා",
+    option5 = "බරණැස",
+    correctIndex = 0
+),
+
+McqQuestion(
+    setNumber = 10,
+    questionText = "මච්ඡ ජනපදයේ වැසියන් ප්‍රසිද්ධ වූයේ",
+    option1 = "නාවික වෙළඳාමට",
+    option2 = "කෘෂිකර්මාන්තයට හා ගව පාලනයට",
+    option3 = "රෙදි කර්මාන්තයට",
+    option4 = "අශ්ව වෙළඳාමට",
+    option5 = "යකඩ කර්මාන්තයට",
+    correctIndex = 1
+),
+
+McqQuestion(
+    setNumber = 10,
+    questionText = "සූරසේන ජනපදයේ අගනුවර වූයේ",
+    option1 = "තක්ෂිලා",
+    option2 = "කොසඹෑ",
+    option3 = "මථුරා",
+    option4 = "උදේනි",
+    option5 = "රාජපුර",
+    correctIndex = 2
+),
+
+McqQuestion(
+    setNumber = 10,
+    questionText = "අස්සක ජනපදය පිහිටා තිබුණේ",
+    option1 = "උතුරු ඉන්දියාවේ",
+    option2 = "නැගෙනහිර ඉන්දියාවේ",
+    option3 = "බටහිර ඉන්දියාවේ",
+    option4 = "දකුණු ඉන්දියාවේ",
+    option5 = "මධ්‍යම ඉන්දියාවේ",
+    correctIndex = 3
+),
+
+McqQuestion(
+    setNumber = 10,
+    questionText = "අවන්ති ජනපදයේ ප්‍රසිද්ධ රජු වූයේ",
+    option1 = "චණ්ඩපජ්ජෝත රජු",
+    option2 = "පසේනදී රජු",
+    option3 = "උදේන රජු",
+    option4 = "බිම්බිසාර රජු",
+    option5 = "පුක්කුසාති රජු",
+    correctIndex = 0
+),
+
+McqQuestion(
+    setNumber = 10,
+    questionText = "ගන්ධාර ජනපදයේ අගනුවර වූයේ",
+    option1 = "චම්පා",
+    option2 = "තක්ෂිලා",
+    option3 = "රජගහ",
+    option4 = "මථුරා",
+    option5 = "විශාලා",
+    correctIndex = 1
+),
+
+McqQuestion(
+    setNumber = 10,
+    questionText = "තක්ෂිලා ප්‍රසිද්ධ වූයේ",
+    option1 = "වරාය නගරයක් ලෙස",
+    option2 = "රෙදි කර්මාන්තය සඳහා",
+    option3 = "අධ්‍යාපන මධ්‍යස්ථානයක් ලෙස",
+    option4 = "ගව පාලනය සඳහා",
+    option5 = "රන් ආකර සඳහා",
+    correctIndex = 2
+),
+
+McqQuestion(
+    setNumber = 10,
+    questionText = "කාම්බෝජ ජනපදය ප්‍රසිද්ධ වූයේ",
+    option1 = "රෙදි කර්මාන්තයට",
+    option2 = "යකඩ කර්මාන්තයට",
+    option3 = "නාවික වෙළඳාමට",
+    option4 = "විශිෂ්ට අශ්වයන් ඇති කිරීම සඳහා",
+    option5 = "කුඹල් කර්මාන්තයට",
+    correctIndex = 3
+),
+
+McqQuestion(
+    setNumber = 10,
+    questionText = "අවසානයේ අනෙකුත් ජනපද අභිබවා මුළු භාරතයේම බලවත්ම රාජ්‍යය බවට පත්වූයේ",
+    option1 = "මගධ",
+    option2 = "කෝසල",
+    option3 = "අවන්ති",
+    option4 = "වත්ස",
+    option5 = "ගන්ධාර",
+    correctIndex = 0
+),      
+
+     
     )
 }
