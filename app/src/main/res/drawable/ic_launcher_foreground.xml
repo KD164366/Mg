@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <group
+        android:translateX="0"
+        android:translateY="0">
+        <!-- Open Book Symbol in Gold -->
+        <path
+            android:fillColor="#FFD700"
+            android:pathData="M 32,46 C 32,46 42,42 54,47 C 66,42 76,46 76,46 L 76,68 C 76,68 66,64 54,69 C 42,64 32,68 32,68 Z" />
+        <path
+            android:fillColor="#FFB703"
+            android:pathData="M 53,47 L 53,69 L 55,69 L 55,47 Z" />
+        <!-- Lotus Petals above book -->
+        <path
+            android:fillColor="#FFF099"
+            android:pathData="M 54,30 C 50,37 42,40 42,40 C 48,43 54,42 54,42 C 54,42 60,43 66,40 C 66,40 58,37 54,30 Z" />
+        <path
+            android:fillColor="#FFD700"
+            android:pathData="M 54,24 C 52,32 54,40 54,40 C 54,40 56,32 54,24 Z" />
+        <!-- Oil Flame -->
+        <path
+            android:fillColor="#FF5722"
+            android:pathData="M 54,18 C 52,21 53,23 54,25 C 55,23 56,21 54,18 Z" />
+    </group>
+</vector>

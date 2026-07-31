@@ -1,0 +1,6 @@
+{
+  "name": "Dilshan with BC",
+  "description": "Buddhist Culture Educational App with Dilshan Nawarathna - Tutes, Notes, PDFs and Daily MCQs for Grade 12 & Grade 13 students",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
